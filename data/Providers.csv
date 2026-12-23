@@ -1,0 +1,51 @@
+Provider_ID,Provider_Name,Provider_Type,Region,Network_Status,Data_Label
+PRV001,Harborview Counseling Partners (Fictional),Behavioral Health,Northeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV002,Summit Counseling Partners (Fictional),Behavioral Health,Southeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV003,Redwood Medical Group (Fictional),Physician Group,Midwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV004,Summit Medical Group (Fictional),Physician Group,Southwest,Out-of-Network,FICTIONAL SYNTHETIC DATA
+PRV005,Meadowbrook Regional Hospital (Fictional),Hospital,West,In-Network,FICTIONAL SYNTHETIC DATA
+PRV006,Summit Pharmacy (Fictional),Pharmacy,Northeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV007,Granite Counseling Partners (Fictional),Behavioral Health,Southeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV008,Redwood Family Physicians (Fictional),Physician Group,Midwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV009,Lakeshore Imaging & Lab (Fictional),Diagnostic Center,Southwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV010,Meadowbrook Medical Group (Fictional),Physician Group,West,In-Network,FICTIONAL SYNTHETIC DATA
+PRV011,Bluefield Imaging & Lab (Fictional),Diagnostic Center,Northeast,Out-of-Network,FICTIONAL SYNTHETIC DATA
+PRV012,Granite Medical Group (Fictional),Physician Group,Southeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV013,Brightwater Medical Group (Fictional),Physician Group,Midwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV014,Meadowbrook Medical Center (Fictional),Hospital,Southwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV015,Brightwater Dental Associates (Fictional),Dental Practice,West,In-Network,FICTIONAL SYNTHETIC DATA
+PRV016,Granite Dental (Fictional),Dental Practice,Northeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV017,Lakeshore Family Physicians (Fictional),Physician Group,Southeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV018,Lakeshore Counseling Partners (Fictional),Behavioral Health,Midwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV019,Stonegate Dental Associates (Fictional),Dental Practice,Southwest,Out-of-Network,FICTIONAL SYNTHETIC DATA
+PRV020,Pinecrest Regional Hospital (Fictional),Hospital,West,In-Network,FICTIONAL SYNTHETIC DATA
+PRV021,Pinecrest Pharmacy (Fictional),Pharmacy,Northeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV022,Granite Family Physicians (Fictional),Physician Group,Southeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV023,Stonegate Imaging & Lab (Fictional),Diagnostic Center,Midwest,Out-of-Network,FICTIONAL SYNTHETIC DATA
+PRV024,Meadowbrook Pharmacy (Fictional),Pharmacy,Southwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV025,Foxglove Dental Associates (Fictional),Dental Practice,West,In-Network,FICTIONAL SYNTHETIC DATA
+PRV026,Summit Diagnostics (Fictional),Diagnostic Center,Northeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV027,Harborview Diagnostics (Fictional),Diagnostic Center,Southeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV028,Silver Oak Family Physicians (Fictional),Physician Group,Midwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV029,Stonegate Counseling Partners (Fictional),Behavioral Health,Southwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV030,Foxglove Rx (Fictional),Pharmacy,West,In-Network,FICTIONAL SYNTHETIC DATA
+PRV031,Maple Pharmacy (Fictional),Pharmacy,Northeast,Out-of-Network,FICTIONAL SYNTHETIC DATA
+PRV032,Granite Dental Associates (Fictional),Dental Practice,Southeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV033,Harborview Imaging & Lab (Fictional),Diagnostic Center,Midwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV034,Prairie Pharmacy (Fictional),Pharmacy,Southwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV035,Bluefield Medical Group (Fictional),Physician Group,West,In-Network,FICTIONAL SYNTHETIC DATA
+PRV036,Granite Pharmacy (Fictional),Pharmacy,Northeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV037,Foxglove Pharmacy (Fictional),Pharmacy,Southeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV038,Willow Medical Center (Fictional),Hospital,Midwest,Out-of-Network,FICTIONAL SYNTHETIC DATA
+PRV039,Pinecrest Counseling Partners (Fictional),Behavioral Health,Southwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV040,Silver Oak Dental (Fictional),Dental Practice,West,In-Network,FICTIONAL SYNTHETIC DATA
+PRV041,Brightwater Regional Hospital (Fictional),Hospital,Northeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV042,Maple Diagnostics (Fictional),Diagnostic Center,Southeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV043,Redwood Regional Hospital (Fictional),Hospital,Midwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV044,Summit Family Physicians (Fictional),Physician Group,Southwest,Out-of-Network,FICTIONAL SYNTHETIC DATA
+PRV045,Pinecrest Family Physicians (Fictional),Physician Group,West,In-Network,FICTIONAL SYNTHETIC DATA
+PRV046,Foxglove Family Physicians (Fictional),Physician Group,Northeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV047,Lakeshore Medical Group (Fictional),Physician Group,Southeast,In-Network,FICTIONAL SYNTHETIC DATA
+PRV048,Willow Regional Hospital (Fictional),Hospital,Midwest,In-Network,FICTIONAL SYNTHETIC DATA
+PRV049,Foxglove Regional Hospital (Fictional),Hospital,Southwest,Out-of-Network,FICTIONAL SYNTHETIC DATA
+PRV050,Harborview Dental (Fictional),Dental Practice,West,In-Network,FICTIONAL SYNTHETIC DATA
