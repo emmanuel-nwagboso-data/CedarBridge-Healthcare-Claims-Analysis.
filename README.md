@@ -284,17 +284,3 @@ January shows few processed claims because the data starts with no work carried 
 1. Open MySQL Workbench and run [`sql/CedarBridge_MySQL_setup.sql`](sql/CedarBridge_MySQL_setup.sql). It creates the `cedarbridge` database and loads the data.
 2. Run [`sql/analysis_queries.sql`](sql/analysis_queries.sql) one query at a time. Part 1 checks the data and Part 2 answers the questions.
 3. Open [`powerbi/CedarBridge_Health.pbix`](powerbi/CedarBridge_Health.pbix) in Power BI Desktop, which is free to download.
-
-## Repository structure
-
-```text
-├── README.md
-├── data/        3 CSV files, Excel workbook, data dictionary
-├── sql/         MySQL setup script, data quality checks and analysis queries
-├── powerbi/     Power BI dashboard file
-└── dashboard/   Dashboard screenshots
-```
-
-## Author
-
-**Emmanuel Nwagboso** · [GitHub](https://github.com/emmanuel-nwagboso-data)
