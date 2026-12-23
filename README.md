@@ -7,8 +7,6 @@ A SQL and Power BI analysis of 2,000 insurance claims for a fictional US health 
 
 ![MySQL](https://img.shields.io/badge/MySQL-SQL%20analysis-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-4%20page%20dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Data](https://img.shields.io/badge/Data-Synthetic%20%28fictional%29-6c757d?style=for-the-badge)
-
 [Overview](#overview) · [Problem](#business-problem-and-objectives) · [Data](#dataset) · [Workflow](#analytical-workflow) · [SQL](#sql-analysis) · [Dashboard](#dashboard) · [Findings](#key-findings) · [Recommendations](#recommendations) · [Skills](#skills-demonstrated) · [Limitations](#challenges-and-limitations) · [Run it](#how-to-run-it)
 
 </div>
