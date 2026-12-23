@@ -12,9 +12,6 @@ A SQL and Power BI analysis of 2,000 insurance claims for a fictional US health 
 [Overview](#overview) · [Problem](#business-problem-and-objectives) · [Data](#dataset) · [Workflow](#analytical-workflow) · [SQL](#sql-analysis) · [Dashboard](#dashboard) · [Findings](#key-findings) · [Recommendations](#recommendations) · [Skills](#skills-demonstrated) · [Limitations](#challenges-and-limitations) · [Run it](#how-to-run-it)
 
 </div>
-
-> **Disclaimer.** CedarBridge Health Network is a fictional organisation. All data in this repository is synthetic and was created for portfolio practice. It is not Molina Healthcare data and does not describe any real company, patient or provider.
-
 <p align="center">
   <img src="dashboard/page1-claims-overview.png" alt="Claims Overview dashboard page" width="900">
 </p>
