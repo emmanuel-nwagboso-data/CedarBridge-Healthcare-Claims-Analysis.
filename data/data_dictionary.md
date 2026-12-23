@@ -1,6 +1,6 @@
 # Data Dictionary
 
-CedarBridge Health Network is a fictional US organisation. The data is invented for portfolio practice. It is not Molina Healthcare data or any real organisation's data.
+CedarBridge Health Network is a fictional US organisation. The data is invented to showcase my analysis skills. It is not any real organisation's data.
 
 Period: 1 Jan to 31 Dec 2025. Money is in US dollars.
 
